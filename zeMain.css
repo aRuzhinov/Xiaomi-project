@@ -1,0 +1,274 @@
+
+#headerDivI{
+    height: 46px;
+    width: 1410px;
+    margin-bottom: 10px;
+    margin-left: -9px;
+    margin-top: -9px;
+    display: flex;
+    background-color: rgb(32, 29, 29);
+}
+.headerDivI_content{
+    height: 46px;
+    width: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#headerDivI_content_exeption{
+    height: 46px;
+    width: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.headerDivI_content_text{
+    color: rgb(159, 153, 153);
+    font-family: sans-serif;
+    font-size: 14px;
+}
+#headerDivII{ 
+   width: 1400px;
+   height: 110px; 
+   margin-left: -9px;
+   margin-top: -9px;
+   background-color: rgb(255, 255, 255);
+   display: flex;
+}
+#xLogo{
+    margin: 25px;
+    margin-right: 70px;
+}
+.headerDivII_content_a{
+
+    height: 105px;
+    width: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 35px;
+}
+.headerDivII_content_b{
+  
+    height: 105px;
+    width: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 40px;
+}
+
+
+
+
+
+
+
+#imgBellowHead{
+    margin-left: -9px;
+    height: 600px;
+    width: 1400px;
+}
+#deliveryInfoBox{
+    height: 100px;
+    width: 1020px;
+    
+    margin-top: 50px;
+    margin-left: 15px;
+    margin-bottom: 20px;
+    
+    border-radius: 10px; 
+    border-style: solid;
+    border-color: orange;
+    border-width: 1.5px;
+
+    padding-left: 320px;
+    padding-top: 12px;
+}
+#deliveryInfoI{
+    margin-left: 70px;
+    font-size: 19px;
+    color: rgb(83, 81, 81);
+    font-family: sans-serif;
+}
+#deliveryInfoII{
+    margin: -10px;
+    font-size: 19px;
+    color: rgb(83, 81, 81);
+    font-family: sans-serif;
+}
+#cardz_holder{
+    width: 1350px;
+    margin: -9px;
+    padding: 20px;
+    display: flex;
+}
+.cardz{
+    height: 530px;
+    width: 325px;
+    border-radius: 16px;
+    border-color: rgb(255, 243, 243);
+    border-width: 2px;
+    border-style: solid;
+    margin-right: 10px;
+    position: relative;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+.cardz:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+.card_I{
+    background: linear-gradient(-30deg, rgb(237, 240, 244) 45%, rgb(184, 209, 237) 45%);
+}
+.card_II{
+    background: linear-gradient(-30deg, rgb(244, 248, 253) 45%, #e1e0ea 45%);
+}
+.card_III{
+    background: linear-gradient(-30deg, #f6faf9 45%, #bde3e2 45%);
+}
+.card_IV{
+    background: linear-gradient(-30deg, rgb(244, 246, 251) 45%, #dcdcdc 45%);
+}
+.badge{
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-bottom-left-radius: 16px;
+    border-top-right-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bI{
+    height: 35px;
+    width: 95px;
+    background-color: rgb(234, 237, 242);
+
+}
+.bII{
+    height: 35px;
+    width: 95px;
+    background-color: rgb(238, 242, 245);
+}
+.bIII{
+    height: 35px;
+    width: 170px;
+    background-color: rgb(238, 242, 245);
+}
+.bIV{
+    height: 35px;
+    width: 140px;
+    background-color: rgb(238, 242, 245);
+}
+.badge_txt{
+    font-family: sans-serif;
+    font-weight: 300;
+}
+.card-header{
+    text-align: center;
+    margin-top: 60px;
+}
+.product-title{
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: sans-serif;
+}
+.product-subtitle{
+    font-size: 14px;
+    font-family: sans-serif;
+    color: rgb(83, 81, 81);
+}
+.cardPic_holderI_II{
+    height: 310px;
+    width: 265px;
+    padding-top: 20px;
+    padding-left: 35px;
+}
+.cardPic_holderIII_IV{
+    height: 355px;
+    width: 290px;
+    padding-top: 40px;
+    padding-left: 30px;
+}
+.pics_bellow_theCardz{
+    margin-top: 25px;
+    margin-left: 10px;
+    width: 1400px;
+}
+.pbC_I{
+    height: 370px;
+}
+.pbC_II{
+    height: 600px;
+    margin-bottom: 50px;
+}
+#endOfSite_box{
+    height: 215px;
+    margin-left: -10px;
+    width: 1400px;
+    border-style: dotted;
+    display: flex;
+}
+#endOfSite_box_I{
+    border-style: dotted;
+    width: 800px;
+    height: 215px;
+    margin-left: -10px;
+    display: flex;
+}
+.ze_endOfSite_mini-boxes{
+    width: 150px;
+    height: 160px;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+.header_endOfSite_mini-boxes_txt{
+    font-family: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 15px;
+    color: #333333;
+    letter-spacing: 1.5px;
+    margin-top: 0px;
+    margin-bottom: 21px;
+
+}
+.endOfSite_mini-boxes_txt{
+    margin-bottom: 5px;
+    margin-top: 0px;
+    font-size: 14px;
+    color: #555555;
+    letter-spacing: 0.2px;
+    transition: color 0.2s ease;
+    font-family: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.endOfSite_mini-boxes_txt:hover{
+  color: rgb(255, 115, 0);
+}
+#endOfSite_box_II{
+    height: 215px;
+    width: 600px;
+    border-style: dotted;
+
+   
+    
+}
+
+
+
+
+#rights{
+    width: 1370px;
+    height: 50px;
+    margin-left: -10px;
+    padding-left: 30px;
+    padding-top: 10px;
+}
+#rights_txt{
+    font-family: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #555555;
+    letter-spacing: 0.2px;
+    line-height: 1.5;
+}
