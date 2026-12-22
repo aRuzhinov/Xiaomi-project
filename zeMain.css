@@ -45,7 +45,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-right: 30px;
+    margin-right: 45px;
 }
 .headerDivII_content_b{
     height: 105px;
@@ -79,12 +79,34 @@
     line-height: 1;
     color: #1e1d1d;
 }
-
-
-
-
-
-
+#headerDivII_content_boxWith-icons{
+    width: 150px;
+    height: 105px;
+    display: flex;
+    margin-right: 20px;
+}
+.headerDivII_content_boxWith-icons_mb{
+    width: 50px;
+    height: 105px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon_a{
+    font-size: 25px;
+}
+.icon_b{
+    font-size: 30px;
+}
+.icon_c{
+    font-size: 28px;
+}
+.icon_a:hover{
+    color: #ff6900;
+}
+.icon_b:hover{
+    color: #ff6900;
+}
 #imgBellowHead{
     margin-left: -9px;
     height: 600px;
